@@ -1,0 +1,120 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+.header{
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+}
+.header .box{
+    display: flex;
+    gap: 40px;
+}
+.header a{
+    text-decoration: none;
+    color: black;
+}
+.header .container{
+    display: flex;
+    gap: 20px;
+}
+.header button{
+    padding: 5px 15px;
+    border-radius: 8px;
+    border: 1px solid #6366F1;
+    color: #6366F1;
+    background-color: white;
+    font-weight: bold;
+}
+.header button:hover{
+    background-color: #6366F1;
+    color: white;
+}
+.section{
+    background-color:#6366F1 ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    gap: 40px;
+}
+.container1{
+    width: 466.30999755859375px;
+    background-color: rgba(255, 192, 203, 0);
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.section h1{
+    color:#FFFFFF ;
+    font-weight: bold;
+
+}
+.section .container1 p{
+    color: #FFFFFF;
+}
+.section .inline{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.section button{
+    width: 190.02000427246094px;
+    height: 60.79999923706055px;
+    border: 0;
+    border-radius:8px ;
+    color: #FFFFFF;
+    background-color: #6365f100;
+}
+.section button:hover{
+    border: 1px solid white;
+}
+.section .container2{
+    width: 553px;
+    height:430px ;
+    background-color: #b9161600;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    
+}
+.section .box{
+    background-color: white;
+    height: 228.77999877929688px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding-top: 30px;
+}
+.section .box2{
+    width: 553px;
+    height:580px ;
+    background-color: #ffffff00;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+
+}
+.section .card{
+    border-radius: 12px;
+    background-color: white;
+    width: 260.78px; ;
+    height: 228.77999877929688px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding-top: 50px;
+}
+.section h3{
+    color: #6366F1;
+}
+.section .card p{
+    color: #6B7280;
+}
